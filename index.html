@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receita Pessoal — Termos de Uso e Política de Privacidade</title>
+    <meta name="description" content="Política de Privacidade e Termos de Uso do aplicativo Receita Pessoal em conformidade com a LGPD (Lei nº 13.709/2018) e Google Play Console.">
+    <style>
+        :root {
+            --bg-color: #0B0F19;
+            --surface-color: #1E293B;
+            --surface-hover: #27354A;
+            --border-color: #334155;
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+            --gold-accent: #FFD700;
+            --gold-muted: rgba(255, 215, 0, 0.12);
+            --green-accent: #10B981;
+            --red-accent: #EF4444;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #F8FAFC;
+                --surface-color: #FFFFFF;
+                --surface-hover: #F1F5F9;
+                --border-color: #E2E8F0;
+                --text-primary: #0F172A;
+                --text-secondary: #475569;
+                --gold-accent: #D97706;
+                --gold-muted: rgba(217, 119, 6, 0.10);
+                --green-accent: #059669;
+                --red-accent: #DC2626;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 36px 20px 28px;
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .badge-app {
+            display: inline-block;
+            background: var(--gold-muted);
+            color: var(--gold-accent);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border: 1px solid var(--gold-accent);
+        }
+
+        h1 {
+            font-size: 1.95rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .meta-info {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-color);
+            padding-top: 12px;
+            margin-top: 12px;
+        }
+
+        .highlight-banner {
+            background: var(--gold-muted);
+            border-left: 4px solid var(--gold-accent);
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+
+        .section-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        .section-card h2 {
+            font-size: 1.25rem;
+            color: var(--gold-accent);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-card p {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-card ul {
+            margin: 10px 0 14px 24px;
+            font-size: 0.95rem;
+        }
+
+        .section-card li {
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .section-card strong {
+            color: var(--text-primary);
+        }
+
+        .badge-pill {
+            display: inline-block;
+            background: var(--border-color);
+            color: var(--text-primary);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-family: monospace;
+        }
+
+        .callout-box {
+            background: var(--surface-hover);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin: 14px 0;
+            font-size: 0.9rem;
+        }
+
+        .deletion-box {
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid var(--red-accent);
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin: 16px 0;
+        }
+
+        .deletion-box h3 {
+            color: var(--red-accent);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 28px 16px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 36px;
+        }
+
+        a {
+            color: var(--gold-accent);
+            text-decoration: underline;
+        }
+
+        a:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="badge-app">Receita Pessoal • v2.5 Pro</span>
+            <h1>Termos de Uso &amp; Política de Privacidade</h1>
+            <p class="subtitle">Conformidade com a LGPD (Lei Geral de Proteção de Dados nº 13.709/2018) e Diretrizes do Google Play Console</p>
+            <div class="meta-info">
+                <strong>Desenvolvedor / Controlador:</strong> Don Santinni (Kleber Santana) • <strong>Contato:</strong> santinni.don@gmail.com<br>
+                <strong>Última atualização:</strong> 16 de Novembro de 2026
+            </div>
+        </header>
+
+        <div class="highlight-banner">
+            🛡️ <strong>Privacidade em Primeiro Lugar:</strong> O Receita Pessoal foi construído com arquitetura <em>Privacy by Design</em> e <em>Zero-PII</em>. Seus dados financeiros são sigilosos, armazenados localmente e criptografados, pertencendo única e exclusivamente a você.
+        </div>
+
+        <!-- Seção 1 -->
+        <section class="section-card">
+            <h2>📋 1. Identificação do Controlador e Abrangência</h2>
+            <p>Esta Política de Privacidade e Termos de Uso aplicam-se a todos os usuários do aplicativo <strong>Receita Pessoal</strong> para dispositivos Android. O responsável pelo tratamento dos dados pessoais é <strong>Don Santinni (Kleber Santana)</strong>, doravante denominado "Controlador".</p>
+            <p>Ao se cadastrar ou utilizar o aplicativo, você manifesta seu consentimento livre, expresso e informado com os termos aqui dispostos, em observância ao Art. 7º, inciso I da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD).</p>
+        </section>
+
+        <!-- Seção 2 -->
+        <section class="section-card">
+            <h2>👤 2. Dados Coletados e Finalidades Específicas</h2>
+            <p>O aplicativo coleta apenas as informações estritamente necessárias para o funcionamento seguro das contas e das ferramentas de controle orçamentário:</p>
+            <ul>
+                <li><strong>Nome Completo:</strong> Identificação visual do titular no aplicativo e nos relatórios gerados.</li>
+                <li><strong>E-mail:</strong> Chave de login, recuperação segura de senha, comunicação de suporte e verificação de assinatura.</li>
+                <li><strong>CPF:</strong> Identificação unívoca da conta para prevenção de fraudes, integridade de sessões multi-usuário e login híbrido seguro. O CPF nunca é compartilhado com terceiros.</li>
+                <li><strong>Telefone / WhatsApp:</strong> Canal direto opcional para recuperação de acesso, suporte técnico e comunicação de aprovação de cadastro por gestores.</li>
+                <li><strong>Credenciais de Acesso (Senha):</strong> Armazenadas exclusivamente sob a forma de hash criptográfico irreversível (<code>SHA-256</code> com Salt e Pepper individualizado). O aplicativo nunca tem acesso à sua senha em texto puro.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 3 -->
+        <section class="section-card">
+            <h2>💰 3. Dados Financeiros e Lançamentos</h2>
+            <p>Registros de receitas, despesas esporádicas, contas fixas, faturas de cartão de crédito e reservas financeiras são de titularidade exclusiva do usuário:</p>
+            <ul>
+                <li><strong>Armazenamento Local Primário:</strong> Seus dados são salvos primariamente no banco de dados local SQLite (Room) do seu dispositivo móvel.</li>
+                <li><strong>Sincronização Segura Opcional:</strong> Quando ativada a sincronização com a nuvem, os dados trafegam exclusivamente via conexões seguras criptografadas (HTTPS / TLS 1.3) para banco de dados relacional isolado.</li>
+                <li><strong>Não Monetização de Dados:</strong> O Receita Pessoal <strong>NÃO</strong> comercializa, não aluga, não transfere e não utiliza suas transações ou históricos financeiros para traçar perfis comportamentais com fins publicitários de terceiros.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 4 -->
+        <section class="section-card">
+            <h2>🏦 4. Notificações Bancárias e Leitura de Avisos</h2>
+            <p>Para automatizar o registro de despesas, o aplicativo disponibiliza recursos opcionais de leitura de transações:</p>
+            <ul>
+                <li><strong>Acesso às Notificações (<span class="badge-pill">NotificationListenerService</span>):</strong> Recurso opcional que analisa em tempo real unicamente notificações originadas de aplicativos bancários oficiais (ex: alertas de compras no cartão ou Pix enviado). O sistema <strong>NÃO</strong> lê mensagens pessoais, conversas de mensageiros ou códigos de autenticação em duas etapas (2FA).</li>
+                <li><strong>Sem Permissões Invasivas de SMS:</strong> O aplicativo respeita rigorosamente as políticas do Google Play e <strong>NÃO</strong> solicita as permissões perigosas <span class="badge-pill">READ_SMS</span> ou <span class="badge-pill">RECEIVE_SMS</span> em sua distribuição pública da Play Store, utilizando apenas serviços padronizados de acessibilidade ou notificações autorizadas voluntariamente pelo usuário.</li>
+                <li><strong>Desativação a qualquer momento:</strong> A permissão pode ser revogada pelo usuário a qualquer instante nas configurações do Android.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 5 -->
+        <section class="section-card">
+            <h2>🛡️ 5. Firewall Local LGPD Zero-PII e Inteligência Artificial</h2>
+            <p>O Receita Pessoal integra recursos avançados de reconhecimento óptico (OCR) e inteligência artificial (Google Gemini) para leitura automática de notas fiscais, cupons e comprovantes em foto ou PDF:</p>
+            <div class="callout-box">
+                <strong>Firewall Sanitizador Zero-PII (SensitiveDataRedactor):</strong> Antes de qualquer envio de texto ou imagem para processamento por inteligência artificial em nuvem, um algoritmo sanitizador local atua diretamente no aparelho removendo previamente:
+                <ul style="margin: 8px 0 0 20px;">
+                    <li>CPFs, RGs e números de documentos pessoais;</li>
+                    <li>Nomes de pessoas físicas;</li>
+                    <li>Chaves Pix completas e números de contas/agências bancárias;</li>
+                    <li>Números de cartões de crédito (preservando apenas últimos 4 dígitos quando necessário para associação).</li>
+                </ul>
+            </div>
+            <p>Dessa forma, os servidores de IA recebem apenas descrições comerciais puras e valores monetários, garantindo sigilo absoluto da sua identidade.</p>
+        </section>
+
+        <!-- Seção 6 -->
+        <section class="section-card">
+            <h2>🔒 6. Criptografia e Camadas de Segurança</h2>
+            <p>O aplicativo adota práticas de segurança bancária e proteção cibernética de ponta:</p>
+            <ul>
+                <li><strong>Keystore AES-256:</strong> Sessões e tokens sensíveis são gravados localmente através de <span class="badge-pill">EncryptedSharedPreferences</span> com chaves criptográficas gerenciadas pelo Android Keystore em hardware seguro.</li>
+                <li><strong>Proteção contra Captura de Tela (<span class="badge-pill">FLAG_SECURE</span>):</strong> O aplicativo ativa proteções que bloqueiam prints de tela, gravações não autorizadas e previews visuais no menu de multitarefa do sistema operacional.</li>
+                <li><strong>Bloqueio Biométrico:</strong> Suporte nativo à autenticação biométrica (impressão digital e reconhecimento facial) e senha do dispositivo via BiometricPrompt.</li>
+                <li><strong>Proteção contra Ataques de Força Bruta:</strong> Limitador de taxa de tentativas de login (<span class="badge-pill">LoginRateLimiter</span>) para neutralizar tentativas automatizadas de invasão.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 7 -->
+        <section class="section-card">
+            <h2>👑 7. Assinatura PRO e Publicidade</h2>
+            <ul>
+                <li><strong>Google Play Billing:</strong> Todas as transações financeiras para aquisição do plano Receita Pessoal PRO são processadas de forma segura e exclusiva pela infraestrutura oficial do <strong>Google Play Billing</strong>. O aplicativo não coleta, não processa e não armazena dados de cartões de pagamento. O gerenciamento e o cancelamento da assinatura podem ser realizados pelo usuário diretamente na Play Store a qualquer momento.</li>
+                <li><strong>Google AdMob:</strong> Usuários do plano gratuito podem visualizar anúncios servidos pela rede Google AdMob. Os anúncios respeitam as diretrizes do Google Play para identificadores de publicidade (Advertising ID) e privacidade de dados. Assinantes PRO usufruem de experiência 100% livre de anúncios.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 8 -->
+        <section class="section-card">
+            <h2>⚖️ 8. Direitos do Titular sob a LGPD</h2>
+            <p>Nos termos do Artigo 18 da Lei nº 13.709/2018 (LGPD), você possui os seguintes direitos garantidos:</p>
+            <ul>
+                <li><strong>Confirmação e Acesso:</strong> Direito de confirmar a existência de tratamento e acessar todos os seus dados pessoais e lançamentos.</li>
+                <li><strong>Correção:</strong> Direito de solicitar a correção de dados incompletos, inexatos ou desatualizados diretamente na tela de Perfil.</li>
+                <li><strong>Portabilidade:</strong> Exportação completa de seus registros em formato PDF detalhado através do menu <em>Perfil → Exportar Relatório em PDF</em>.</li>
+                <li><strong>Revogação do Consentimento e Eliminação:</strong> Direito de revogar o consentimento e exigir a eliminação total e definitiva dos dados tratados.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 9: Exclusão de Conta e Dados (Google Play Data Safety) -->
+        <section class="section-card">
+            <h2>🗑️ 9. Exclusão Permanente de Conta e Eliminação de Dados</h2>
+            <p>Em conformidade estrita com as políticas de <strong>Segurança dos Dados do Google Play Console</strong> e com o direito de eliminação da LGPD, disponibilizamos dois mecanismos simples e transparentes para exclusão definitiva de conta e dados:</p>
+
+            <div class="deletion-box">
+                <h3>Opção 1: Exclusão Automática Direta no Aplicativo (Imediata)</h3>
+                <p>O próprio usuário pode excluir sua conta e todos os seus dados a qualquer momento, sem necessidade de intervenção humana:</p>
+                <ol style="margin-left: 20px; margin-top: 8px;">
+                    <li>Abra o aplicativo <strong>Receita Pessoal</strong> e faça login em sua conta;</li>
+                    <li>Acesse a aba ou toque na foto/ícone de <strong>Perfil</strong>;</li>
+                    <li>Role até o final da tela e selecione a opção <strong>"Excluir Conta Permanentemente"</strong>;</li>
+                    <li>Confirme a solicitação na caixa de diálogo de segurança.</li>
+                </ol>
+                <p style="margin-top: 10px;"><strong>O que é excluído imediatamente:</strong> Cadastro pessoal (nome, e-mail, CPF, telefone), senhas e credenciais, todos os lançamentos financeiros, despesas, receitas, faturas, configurações locais do aparelho e registros no banco de dados na nuvem. A exclusão é irreversível.</p>
+            </div>
+
+            <div class="deletion-box" style="border-color: var(--border-color); background: var(--surface-hover);">
+                <h3 style="color: var(--gold-accent);">Opção 2: Solicitação por E-mail (Suporte)</h3>
+                <p>Caso tenha desinstalado o aplicativo ou perdido o acesso ao dispositivo, você pode solicitar a exclusão remota enviando um e-mail para:</p>
+                <p style="margin-top: 8px; font-size: 1rem;"><strong>E-mail:</strong> <a href="mailto:santinni.don@gmail.com">santinni.don@gmail.com</a></p>
+                <p style="margin-top: 6px;"><strong>Assunto:</strong> Solicitação de Exclusão de Conta — Receita Pessoal</p>
+                <p style="margin-top: 6px;">Informe seu e-mail cadastrado ou CPF para validação de titularidade. Todos os registros serão permanentemente destruídos em até 48 horas úteis, com envio de confirmação formal.</p>
+            </div>
+        </section>
+
+        <!-- Seção 10: Termos de Uso -->
+        <section class="section-card">
+            <h2>📜 10. Termos de Uso e Responsabilidades</h2>
+            <ul>
+                <li><strong>Finalidade Informativa:</strong> O Receita Pessoal é uma ferramenta auxiliar para gestão financeira pessoal. O usuário é o único responsável pela veracidade dos dados inseridos e pelas decisões financeiras tomadas.</li>
+                <li><strong>Guarda de Credenciais:</strong> É dever do usuário manter o sigilo de suas credenciais de acesso e a segurança física de seu aparelho celular.</li>
+                <li><strong>Disponibilidade:</strong> O desenvolvedor empenha os melhores esforços técnicos para garantir a estabilidade do serviço, mas não se responsabiliza por interrupções temporárias decorrentes de serviços de conectividade, telecomunicações ou falhas no hardware do usuário.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 11: Contato -->
+        <section class="section-card">
+            <h2>📬 11. Canal de Contato e Encarregado de Dados (DPO)</h2>
+            <p>Para dúvidas, sugestões, solicitações de direitos de titular ou esclarecimentos sobre esta Política de Privacidade, entre em contato diretamente com o Encarregado pelo tratamento de dados:</p>
+            <p style="margin-top: 10px;">
+                <strong>Encarregado / Desenvolvedor:</strong> Don Santinni (Kleber Santana)<br>
+                <strong>E-mail de Contato:</strong> <a href="mailto:santinni.don@gmail.com">santinni.don@gmail.com</a><br>
+                <strong>Localidade:</strong> Brasil
+            </p>
+        </section>
+
+        <footer>
+            <p>© 2026 Receita Pessoal. Todos os direitos reservados.</p>
+            <p style="margin-top: 4px;">Desenvolvido com excelência por Don Santinni.</p>
+        </footer>
+    </div>
+</body>
+</html>
